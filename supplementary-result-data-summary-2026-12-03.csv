@@ -1,0 +1,33 @@
+metric,value,note,source_url
+HSC 2026 main result date,2026-10-31 11:00 +06,Published,https://educationboardresult.info/hsc-supplementary-result-2026/
+HSC 2026 pass rate,52.12%,Main result,https://educationboardresult.info/hsc-supplementary-result-2026/
+HSC 2026 GPA-5,40084,Main result,https://educationboardresult.info/hsc-supplementary-result-2026/
+HSC 2026 failed,594113,Of 1240798 candidates,https://educationboardresult.info/hsc-supplementary-result-2026/
+Supplementary eligible failed 1-2 subjects,422905,"298040 one subject; 124865 two subjects",https://educationboardresult.info/hsc-supplementary-result-2026/
+Supplementary form fill-up,365911,Labelled candidate count,https://educationboardresult.info/hsc-supplementary-result-2026/
+Supplementary sitting,361952,At 628 centres; difference from form fill-up unreconciled,https://educationboardresult.info/hsc-supplementary-result-2026/
+English subject fails,243528,Subject-wise fail count,https://educationboardresult.info/hsc-supplementary-result-2026/
+ICT subject fails,138493,Subject-wise fail count,https://educationboardresult.info/hsc-supplementary-result-2026/
+English applications,246286,Applications not unique students,https://educationboardresult.info/hsc-supplementary-result-2026/
+ICT applications,138514,Applications not unique students,https://educationboardresult.info/hsc-supplementary-result-2026/
+Chemistry applications,27466,Applications not unique students,https://educationboardresult.info/hsc-supplementary-result-2026/
+Re-scrutiny applicants,291211,Corrected statistics,https://educationboardresult.info/hsc-supplementary-result-2026/
+Re-scrutiny scripts,1087416,Corrected statistics,https://educationboardresult.info/hsc-supplementary-result-2026/
+Re-scrutiny changed results,23145,7.95% corrected figure,https://educationboardresult.info/hsc-supplementary-result-2026/
+Re-scrutiny fail to pass,5548,Corrected statistics,https://educationboardresult.info/hsc-supplementary-result-2026/
+Re-scrutiny new GPA-5,1620,Corrected statistics,https://educationboardresult.info/hsc-supplementary-result-2026/
+Dhaka re-scrutiny changed,5853,7.16%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Cumilla re-scrutiny changed,2813,11.17%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Mymensingh re-scrutiny changed,2668,14.14% highest rate,https://educationboardresult.info/hsc-supplementary-result-2026/
+Technical re-scrutiny changed,2307,13.23%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Chattogram re-scrutiny changed,2043,7.53%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Dinajpur re-scrutiny changed,2035,8.30%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Jashore re-scrutiny changed,1736,6.61%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Sylhet re-scrutiny changed,1267,8.77%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Madrasah re-scrutiny changed,1128,9.49%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Rajshahi re-scrutiny changed,775,2.47% lowest rate,https://educationboardresult.info/hsc-supplementary-result-2026/
+Barishal re-scrutiny changed,520,4.23%,https://educationboardresult.info/hsc-supplementary-result-2026/
+Supplementary result status,Not published yet,Boards aim to publish by 2026-12-31; exact date not confirmed,https://educationboardresult.info/hsc-supplementary-result-2026/
+General board SMS expected,HSC <board code> <roll> 2026 to 16140,Expected format; boards confirm on result day,https://educationboardresult.info/hsc-supplementary-result-2026/
+Alim SMS expected,ALIM MAD <roll> 2026 to 16140,Expected format; board notice controls,https://educationboardresult.info/hsc-supplementary-result-2026/
+Technical SMS expected,HSC TEC <roll> 2026 to 16140,Expected format; BTEB notice controls,https://educationboardresult.info/hsc-supplementary-result-2026/
